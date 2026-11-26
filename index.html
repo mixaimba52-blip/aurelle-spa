@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta
+			name="description"
+			content="AURELLE SPA — демонстрационный сайт премиального SPA-салона. Ознакомьтесь с услугами, командой, атмосферой и онлайн-записью в демо-режиме."
+		>
+		<meta name="theme-color" content="#111827">
+		<title>AURELLE SPA | Искусство истинного расслабления</title>
+		<link rel="icon" type="image/svg+xml" href="favicon.svg">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+			rel="stylesheet"
+		>
+		<link rel="stylesheet" href="style.css">
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<a class="skip-link" href="#main-content">Перейти к содержимому</a>
+		<header class="site-header">
+			<div class="site-header__inner">
+				<a class="brand" href="#home" aria-label="AURELLE SPA — на главную">
+					<span class="brand__name">AURELLE</span>
+					<span class="brand__descriptor">SPA</span>
+				</a>
+
+				<button
+					class="menu-toggle"
+					type="button"
+					aria-label="Открыть меню"
+					aria-controls="primary-navigation"
+					aria-expanded="false"
+				>
+					<span class="menu-toggle__line"></span>
+					<span class="menu-toggle__line"></span>
+				</button>
+
+				<nav class="primary-navigation" id="primary-navigation" aria-label="Основная навигация">
+					<a class="primary-navigation__link" href="#home">Главная</a>
+					<a class="primary-navigation__link" href="#about">О салоне</a>
+					<a class="primary-navigation__link" href="#services">Услуги</a>
+					<a class="primary-navigation__link" href="#specialists">Специалисты</a>
+					<a class="primary-navigation__link" href="#booking">Онлайн-запись</a>
+					<a class="primary-navigation__link" href="#contacts">Контакты</a>
+				</nav>
+
+				<a class="button button--header" href="#booking">Записаться</a>
+			</div>
+		</header>
+
+		<main id="main-content">
+			<section class="hero" id="home" aria-labelledby="hero-title">
+				<img
+					class="hero__image"
+					src="https://images.unsplash.com/photo-1787651343620-8d5303006ecb?auto=format&amp;fit=crop&amp;w=2400&amp;q=85"
+					srcset="https://images.unsplash.com/photo-1787651343620-8d5303006ecb?auto=format&amp;fit=crop&amp;w=480&amp;q=85 480w, https://images.unsplash.com/photo-1787651343620-8d5303006ecb?auto=format&amp;fit=crop&amp;w=768&amp;q=85 768w, https://images.unsplash.com/photo-1787651343620-8d5303006ecb?auto=format&amp;fit=crop&amp;w=1280&amp;q=85 1280w, https://images.unsplash.com/photo-1787651343620-8d5303006ecb?auto=format&amp;fit=crop&amp;w=1920&amp;q=85 1920w, https://images.unsplash.com/photo-1787651343620-8d5303006ecb?auto=format&amp;fit=crop&amp;w=2400&amp;q=85 2400w"
+					sizes="100vw"
+					alt=""
+					fetchpriority="high"
+				>
+				<div class="hero__content">
+					<p class="hero__eyebrow">Премиальное пространство отдыха</p>
+					<h1 class="hero__title" id="hero-title">Искусство истинного расслабления.</h1>
+					<p class="hero__description">
+						Откройте для себя пространство гармонии, восстановления и заботы о себе.
+					</p>
+					<div class="hero__actions">
+						<a class="button button--primary" href="#booking">Записаться на процедуру</a>
+						<a class="hero__secondary-link" href="#services">
+							<span>Открыть наши услуги</span>
+							<span class="hero__link-arrow" aria-hidden="true">↗</span>
+						</a>
+					</div>
+				</div>
+				<div class="hero__index" aria-hidden="true">
+					<span>01</span>
+					<span class="hero__index-rule"></span>
+					<span>05</span>
+				</div>
+			</section>
+
+			<section class="about" id="about" aria-labelledby="about-title">
+				<div class="about__inner">
+					<div class="about__content">
+						<p class="about__eyebrow">Наша философия</p>
+						<h2 class="about__title" id="about-title">Пространство, где время принадлежит вам</h2>
+						<p class="about__description">
+							AURELLE SPA — это место, созданное для восстановления внутреннего баланса, гармонии и заботы о себе. Мы объединили атмосферу уединения, продуманный комфорт и искусство профессионального ухода, чтобы каждый визит становился особенным моментом.
+						</p>
+						<ol class="about__features" aria-label="Наши принципы">
+							<li class="about__feature">
+								<span class="about__feature-number" aria-hidden="true">01</span>
+								<div>
+									<h3 class="about__feature-title">Индивидуальный подход</h3>
+									<p class="about__feature-description">Внимание к вашим пожеланиям и особенностям.</p>
+								</div>
+							</li>
+							<li class="about__feature">
+								<span class="about__feature-number" aria-hidden="true">02</span>
+								<div>
+									<h3 class="about__feature-title">Атмосфера гармонии</h3>
+									<p class="about__feature-description">Спокойствие, комфорт и эстетика в каждой детали.</p>
+								</div>
+							</li>
+							<li class="about__feature">
+								<span class="about__feature-number" aria-hidden="true">03</span>
+								<div>
+									<h3 class="about__feature-title">Искусство заботы</h3>
+									<p class="about__feature-description">Продуманные процедуры для полноценного отдыха.</p>
+								</div>
+							</li>
+						</ol>
+					</div>
+					<figure class="about__visual">
+						<img
+							class="about__image"
+								src="https://images.unsplash.com/photo-1737352777897-e22953991a32?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+							alt="Светлый интерьер спа-кабинета с массажным столом, ванной и душевой."
+							loading="lazy"
+						>
+					</figure>
+				</div>
+			</section>
+
+			<section class="services" id="services" aria-labelledby="services-title">
+				<div class="services__inner">
+					<header class="services__header">
+						<p class="services__eyebrow">Наши услуги</p>
+						<h2 class="services__title" id="services-title">Искусство заботы о себе</h2>
+						<p class="services__description">
+							Выберите процедуру, которая поможет восстановить силы, расслабиться и почувствовать гармонию.
+						</p>
+						<p class="services__notice">Услуги и цены указаны в демонстрационных целях.</p>
+					</header>
+
+					<div class="services__grid">
+						<article class="service-card">
+							<figure class="service-card__visual">
+								<img
+									class="service-card__image"
+									src="https://images.unsplash.com/photo-1709755491926-f7aa83748967?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+									alt="Расслабляющий массаж спины в спа-салоне."
+									loading="lazy"
+									decoding="async"
+								>
+								<figcaption class="service-card__index" aria-hidden="true">01</figcaption>
+							</figure>
+							<div class="service-card__body">
+								<h3 class="service-card__title">Расслабляющий массаж</h3>
+								<p class="service-card__description">Мягкие техники для глубокого расслабления и восстановления.</p>
+								<dl class="service-card__details">
+									<div><dt>Продолжительность</dt><dd>60 минут</dd></div>
+									<div><dt>Демо-цена</dt><dd>3 500 ₽</dd></div>
+								</dl>
+							</div>
+						</article>
+
+						<article class="service-card">
+							<figure class="service-card__visual">
+								<img
+									class="service-card__image"
+									src="https://images.unsplash.com/photo-1741522509438-a120c0bb5e88?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+									alt="Специалист выполняет массаж спины в спа-кабинете."
+									loading="lazy"
+									decoding="async"
+								>
+								<figcaption class="service-card__index" aria-hidden="true">02</figcaption>
+							</figure>
+							<div class="service-card__body">
+								<h3 class="service-card__title">Восстанавливающий массаж</h3>
+								<p class="service-card__description">Процедура для снятия напряжения и ощущения лёгкости.</p>
+								<dl class="service-card__details">
+									<div><dt>Продолжительность</dt><dd>90 минут</dd></div>
+									<div><dt>Демо-цена</dt><dd>4 500 ₽</dd></div>
+								</dl>
+							</div>
+						</article>
+
+						<article class="service-card">
+							<figure class="service-card__visual">
+								<img
+									class="service-card__image"
+									src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+									alt="Массаж горячими камнями в атмосфере спа-салона."
+									loading="lazy"
+									decoding="async"
+								>
+								<figcaption class="service-card__index" aria-hidden="true">03</figcaption>
+							</figure>
+							<div class="service-card__body">
+								<h3 class="service-card__title">SPA-ритуал для тела</h3>
+								<p class="service-card__description">Комплексный уход и приятные ощущения для тела.</p>
+								<dl class="service-card__details">
+									<div><dt>Продолжительность</dt><dd>90 минут</dd></div>
+									<div><dt>Демо-цена</dt><dd>5 500 ₽</dd></div>
+								</dl>
+							</div>
+						</article>
+
+						<article class="service-card">
+							<figure class="service-card__visual">
+								<img
+									class="service-card__image"
+									src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+									alt="Деликатная процедура ухода за лицом в салоне."
+									loading="lazy"
+									decoding="async"
+								>
+								<figcaption class="service-card__index" aria-hidden="true">04</figcaption>
+							</figure>
+							<div class="service-card__body">
+								<h3 class="service-card__title">Уход за лицом</h3>
+								<p class="service-card__description">Деликатная процедура для ухода за кожей и отдыха.</p>
+								<dl class="service-card__details">
+									<div><dt>Продолжительность</dt><dd>60 минут</dd></div>
+									<div><dt>Демо-цена</dt><dd>4 000 ₽</dd></div>
+								</dl>
+							</div>
+						</article>
+
+						<article class="service-card">
+							<figure class="service-card__visual">
+								<img
+									class="service-card__image"
+									src="https://images.unsplash.com/photo-1737352777897-e22953991a32?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+									alt="Спокойный интерьер спа-кабинета с душевой и зоной отдыха."
+									loading="lazy"
+									decoding="async"
+								>
+								<figcaption class="service-card__index" aria-hidden="true">05</figcaption>
+							</figure>
+							<div class="service-card__body">
+								<h3 class="service-card__title">Термальная зона</h3>
+								<p class="service-card__description">Время для спокойного отдыха и восстановления.</p>
+								<dl class="service-card__details">
+									<div><dt>Продолжительность</dt><dd>45 минут</dd></div>
+									<div><dt>Демо-цена</dt><dd>2 000 ₽</dd></div>
+								</dl>
+							</div>
+						</article>
+
+						<article class="service-card">
+							<figure class="service-card__visual">
+								<img
+									class="service-card__image"
+									src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+									alt="Спа-принадлежности для комплексного ритуала ухода и отдыха."
+									loading="lazy"
+									decoding="async"
+								>
+								<figcaption class="service-card__index" aria-hidden="true">06</figcaption>
+							</figure>
+							<div class="service-card__body">
+								<h3 class="service-card__title">Комплексная SPA-программа</h3>
+								<p class="service-card__description">Несколько процедур в едином ритуале заботы о себе.</p>
+								<dl class="service-card__details">
+									<div><dt>Продолжительность</dt><dd>120 минут</dd></div>
+									<div><dt>Демо-цена</dt><dd>7 500 ₽</dd></div>
+								</dl>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="specialists" id="specialists" aria-labelledby="specialists-title">
+				<div class="specialists__inner">
+					<header class="specialists__header">
+						<p class="specialists__eyebrow">Команда AURELLE</p>
+						<h2 class="specialists__title" id="specialists-title">Наши специалисты</h2>
+						<p class="specialists__description">Профессионализм, забота и внимание к каждой детали</p>
+					</header>
+
+					<div class="specialists__grid">
+						<article class="specialist-card">
+							<figure class="specialist-card__visual">
+								<img
+									class="specialist-card__image"
+									src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;crop=faces&amp;w=900&amp;q=85"
+									alt="Портрет специалиста по массажу Елены Морозовой."
+									loading="lazy"
+									decoding="async"
+								>
+							</figure>
+							<div class="specialist-card__body">
+								<p class="specialist-card__specialty">Массаж и восстановление</p>
+								<h3 class="specialist-card__name">Елена Морозова</h3>
+								<p class="specialist-card__role">Ведущий массажист</p>
+								<p class="specialist-card__experience">Более 9 лет практики. Помогает снять напряжение и вернуть телу ощущение лёгкости.</p>
+								<a class="button specialist-card__button" href="#booking">Записаться</a>
+							</div>
+						</article>
+
+						<article class="specialist-card">
+							<figure class="specialist-card__visual">
+								<img
+									class="specialist-card__image"
+									src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;crop=faces&amp;w=900&amp;q=85"
+									alt="Портрет специалиста по SPA-ритуалам Андрея Волкова."
+									loading="lazy"
+									decoding="async"
+								>
+							</figure>
+							<div class="specialist-card__body">
+								<p class="specialist-card__specialty">SPA-ритуалы</p>
+								<h3 class="specialist-card__name">Андрей Волков</h3>
+								<p class="specialist-card__role">SPA-терапевт</p>
+								<p class="specialist-card__experience">7 лет в SPA-практике. Создаёт индивидуальные программы глубокого расслабления.</p>
+								<a class="button specialist-card__button" href="#booking">Записаться</a>
+							</div>
+						</article>
+
+						<article class="specialist-card">
+							<figure class="specialist-card__visual">
+								<img
+									class="specialist-card__image"
+									src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;crop=faces&amp;w=900&amp;q=85"
+									alt="Портрет косметолога Виктории Лебедевой."
+									loading="lazy"
+									decoding="async"
+								>
+							</figure>
+							<div class="specialist-card__body">
+								<p class="specialist-card__specialty">Уход за лицом</p>
+								<h3 class="specialist-card__name">Виктория Лебедева</h3>
+								<p class="specialist-card__role">Косметолог-эстетист</p>
+								<p class="specialist-card__experience">8 лет опыта в эстетическом уходе. Подбирает деликатные процедуры с учётом особенностей кожи.</p>
+								<a class="button specialist-card__button" href="#booking">Записаться</a>
+							</div>
+						</article>
+
+						<article class="specialist-card">
+							<figure class="specialist-card__visual">
+								<img
+									class="specialist-card__image"
+									src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;crop=faces&amp;w=900&amp;q=85"
+									alt="Портрет специалиста по телесным практикам Михаила Орлова."
+									loading="lazy"
+									decoding="async"
+								>
+							</figure>
+							<div class="specialist-card__body">
+								<p class="specialist-card__specialty">Телесные практики</p>
+								<h3 class="specialist-card__name">Михаил Орлов</h3>
+								<p class="specialist-card__role">Мастер wellness-программ</p>
+								<p class="specialist-card__experience">Более 10 лет практики. Сочетает мягкие техники для восстановления энергии и баланса.</p>
+								<a class="button specialist-card__button" href="#booking">Записаться</a>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="experience" id="experience" aria-labelledby="experience-title">
+				<div class="experience__inner">
+					<figure class="experience__visual">
+						<img
+							class="experience__image"
+							src="https://images.unsplash.com/photo-1737352777897-e22953991a32?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+							alt="Уединённый интерьер SPA-кабинета, созданный для спокойного отдыха."
+							loading="lazy"
+							decoding="async"
+						>
+						<figcaption class="experience__image-caption">AURELLE SPA · ВАШЕ ВРЕМЯ ДЛЯ СЕБЯ</figcaption>
+					</figure>
+
+					<div class="experience__content">
+						<p class="experience__eyebrow">Опыт AURELLE</p>
+						<h2 class="experience__title" id="experience-title">Искусство истинного расслабления</h2>
+						<p class="experience__description">
+							Здесь забота становится искусством: мягкий свет, спокойный ритм и внимание к вашим желаниям помогают оставить повседневность за дверью и посвятить время себе.
+						</p>
+
+						<ul class="experience__benefits" aria-label="Преимущества AURELLE SPA">
+							<li class="experience__benefit">
+								<span class="experience__benefit-number" aria-hidden="true">01</span>
+								<div>
+									<h3 class="experience__benefit-title">Индивидуальный подход</h3>
+									<p class="experience__benefit-description">Программа отдыха с учётом ваших пожеланий и особенностей.</p>
+								</div>
+							</li>
+							<li class="experience__benefit">
+								<span class="experience__benefit-number" aria-hidden="true">02</span>
+								<div>
+									<h3 class="experience__benefit-title">Профессиональные специалисты</h3>
+									<p class="experience__benefit-description">Опытные мастера, для которых важна каждая деталь вашего визита.</p>
+								</div>
+							</li>
+							<li class="experience__benefit">
+								<span class="experience__benefit-number" aria-hidden="true">03</span>
+								<div>
+									<h3 class="experience__benefit-title">Премиальная косметика и материалы</h3>
+									<p class="experience__benefit-description">Тщательно подобранные средства для комфорта и бережного ухода.</p>
+								</div>
+							</li>
+						</ul>
+
+						<a class="button experience__button" href="#about">Открыть для себя AURELLE</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+				<div class="gallery__inner">
+					<header class="gallery__header">
+						<p class="gallery__eyebrow">Пространство гармонии</p>
+						<h2 class="gallery__title" id="gallery-title">Атмосфера AURELLE</h2>
+						<p class="gallery__description">Интерьеры, ритуалы и тихие детали, из которых складывается время для себя.</p>
+					</header>
+
+					<div class="gallery__grid" aria-label="Фотографии SPA AURELLE">
+						<button
+							class="gallery__item gallery__item--feature"
+							type="button"
+							data-gallery-open
+							data-full-src="https://images.unsplash.com/photo-1737352777897-e22953991a32?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+							data-image-alt="Светлый интерьер спа-кабинета с массажным столом, ванной и душевой."
+							data-caption="Кабинет для вашего ритуала"
+							aria-label="Увеличить фотографию: кабинет для SPA-процедур"
+						>
+							<img src="https://images.unsplash.com/photo-1737352777897-e22953991a32?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="" loading="lazy" decoding="async">
+							<span class="gallery__caption">Кабинет для вашего ритуала</span>
+							<span class="gallery__zoom" aria-hidden="true">+</span>
+						</button>
+
+						<button
+							class="gallery__item gallery__item--tall"
+							type="button"
+							data-gallery-open
+							data-full-src="https://images.unsplash.com/photo-1709755491926-f7aa83748967?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+							data-image-alt="Расслабляющий массаж в тёплой и спокойной атмосфере."
+							data-caption="Искусство прикосновения"
+							aria-label="Увеличить фотографию: расслабляющий массаж"
+						>
+							<img src="https://images.unsplash.com/photo-1709755491926-f7aa83748967?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+							<span class="gallery__caption">Искусство прикосновения</span>
+							<span class="gallery__zoom" aria-hidden="true">+</span>
+						</button>
+
+						<button
+							class="gallery__item gallery__item--tall"
+							type="button"
+							data-gallery-open
+							data-full-src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+							data-image-alt="Детали SPA-ритуала: полотенца, масла и натуральные материалы."
+							data-caption="Тишина в деталях"
+							aria-label="Увеличить фотографию: детали SPA-ритуала"
+						>
+							<img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+							<span class="gallery__caption">Тишина в деталях</span>
+							<span class="gallery__zoom" aria-hidden="true">+</span>
+						</button>
+
+						<button
+							class="gallery__item gallery__item--feature"
+							type="button"
+							data-gallery-open
+							data-full-src="https://images.unsplash.com/photo-1741522509438-a120c0bb5e88?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+							data-image-alt="Специалист проводит расслабляющую процедуру в SPA-кабинете."
+							data-caption="Забота в каждом движении"
+							aria-label="Увеличить фотографию: SPA-процедура"
+						>
+							<img src="https://images.unsplash.com/photo-1741522509438-a120c0bb5e88?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="" loading="lazy" decoding="async">
+							<span class="gallery__caption">Забота в каждом движении</span>
+							<span class="gallery__zoom" aria-hidden="true">+</span>
+						</button>
+
+						<button
+							class="gallery__item gallery__item--tall"
+							type="button"
+							data-gallery-open
+							data-full-src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+							data-image-alt="SPA-ритуал с тёплыми камнями и натуральными маслами."
+							data-caption="Ритуал восстановления"
+							aria-label="Увеличить фотографию: ритуал с тёплыми камнями"
+						>
+							<img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+							<span class="gallery__caption">Ритуал восстановления</span>
+							<span class="gallery__zoom" aria-hidden="true">+</span>
+						</button>
+
+						<button
+							class="gallery__item gallery__item--tall"
+							type="button"
+							data-gallery-open
+							data-full-src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&amp;fit=crop&amp;w=1800&amp;q=85"
+							data-image-alt="Деликатная процедура ухода за лицом в спокойной обстановке."
+							data-caption="Время для себя"
+							aria-label="Увеличить фотографию: процедура ухода за лицом"
+						>
+							<img src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+							<span class="gallery__caption">Время для себя</span>
+							<span class="gallery__zoom" aria-hidden="true">+</span>
+						</button>
+					</div>
+
+					<div class="gallery__footer">
+						<a class="gallery__link" href="#reviews">Читать отзывы гостей <span aria-hidden="true">↗</span></a>
+					</div>
+				</div>
+			</section>
+
+			<section class="reviews" id="reviews" aria-labelledby="reviews-title">
+				<div class="reviews__inner">
+					<header class="reviews__header">
+						<p class="reviews__eyebrow">Впечатления гостей</p>
+						<h2 class="reviews__title" id="reviews-title">Что говорят наши гости</h2>
+						<p class="reviews__notice">Демонстрационные отзывы для макета сайта. Это не реальные отзывы клиентов.</p>
+					</header>
+
+					<div class="reviews__grid">
+						<article class="review-card">
+							<div class="review-card__topline">
+								<span class="review-card__demo">Демо</span>
+								<span class="review-card__rating" role="img" aria-label="Оценка: 5 из 5"><span aria-hidden="true">★★★★★</span></span>
+							</div>
+							<blockquote class="review-card__quote">
+								<p>«Всё было продумано до мелочей: спокойная атмосфера и очень бережное отношение. После массажа почувствовала, как отпустило напряжение.»</p>
+							</blockquote>
+							<p class="review-card__name">Анна К.</p>
+							<p class="review-card__service">Расслабляющий массаж</p>
+						</article>
+
+						<article class="review-card">
+							<div class="review-card__topline">
+								<span class="review-card__demo">Демо</span>
+								<span class="review-card__rating" role="img" aria-label="Оценка: 5 из 5"><span aria-hidden="true">★★★★★</span></span>
+							</div>
+							<blockquote class="review-card__quote">
+								<p>«Прекрасное место, чтобы замедлиться. Специалист внимательно уточнила пожелания, а ритуал помог переключиться и по-настоящему отдохнуть.»</p>
+							</blockquote>
+							<p class="review-card__name">София М.</p>
+							<p class="review-card__service">SPA-ритуал для тела</p>
+						</article>
+
+						<article class="review-card">
+							<div class="review-card__topline">
+								<span class="review-card__demo">Демо</span>
+								<span class="review-card__rating" role="img" aria-label="Оценка: 5 из 5"><span aria-hidden="true">★★★★★</span></span>
+							</div>
+							<blockquote class="review-card__quote">
+								<p>«Очень уютно и спокойно. Уход подобрали с учётом моих пожеланий, а после процедуры кожа ощущалась свежей и увлажнённой.»</p>
+							</blockquote>
+							<p class="review-card__name">Мария Л.</p>
+							<p class="review-card__service">Уход за лицом</p>
+						</article>
+
+						<article class="review-card">
+							<div class="review-card__topline">
+								<span class="review-card__demo">Демо</span>
+								<span class="review-card__rating" role="img" aria-label="Оценка: 5 из 5"><span aria-hidden="true">★★★★★</span></span>
+							</div>
+							<blockquote class="review-card__quote">
+								<p>«Понравилось внимание к деталям и ощущение уединения. Вышла отдохнувшей и с чувством, что это время действительно принадлежало мне.»</p>
+							</blockquote>
+							<p class="review-card__name">Екатерина В.</p>
+							<p class="review-card__service">Восстанавливающий массаж</p>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="contact-cta" id="contacts" aria-labelledby="contacts-title">
+				<div class="contact-cta__inner">
+					<div class="contact-cta__content">
+						<p class="contact-cta__eyebrow">Ваше время для себя</p>
+						<h2 class="contact-cta__title" id="contacts-title">Запланируйте момент заботы о себе</h2>
+						<p class="contact-cta__description">Выберите процедуру, а команда AURELLE поможет подобрать ритуал для вашего отдыха.</p>
+					</div>
+					<a class="button contact-cta__button" href="#booking">Записаться онлайн</a>
+				</div>
+			</section>
+
+			<section class="booking" id="booking" aria-labelledby="booking-title">
+				<div class="booking__inner">
+					<header class="booking__header">
+						<p class="booking__eyebrow">Ваше время для себя</p>
+						<h2 class="booking__title" id="booking-title">Онлайн-запись</h2>
+						<p class="booking__description">Выберите процедуру и удобное время. Мы подготовили демонстрационный сценарий записи.</p>
+					</header>
+
+					<p class="booking__notice" role="note">
+						<span class="booking__notice-mark" aria-hidden="true">i</span>
+						Это демонстрационная запись. Данные никуда не отправляются.
+					</p>
+
+					<form class="booking__form" id="booking-form" novalidate>
+						<div class="booking__progress" aria-live="polite">
+							<div class="booking__progress-copy">
+								<span class="booking__progress-step" data-booking-progress-label>Шаг 1 из 6</span>
+								<span class="booking__progress-title" data-booking-progress-title>Выбор услуги</span>
+							</div>
+							<div class="booking__progress-track" aria-hidden="true">
+								<span class="booking__progress-value" data-booking-progress-value></span>
+							</div>
+						</div>
+
+						<div class="booking__panel" data-booking-panel="1" aria-labelledby="booking-service-title">
+							<h3 class="booking__panel-title" id="booking-service-title">Какой ритуал выберем?</h3>
+							<p class="booking__panel-description">Выберите одну из процедур AURELLE SPA.</p>
+							<div class="booking__option-grid" id="booking-services" role="group" aria-label="Выбор услуги"></div>
+						</div>
+
+						<div class="booking__panel" data-booking-panel="2" aria-labelledby="booking-specialist-title" hidden>
+							<h3 class="booking__panel-title" id="booking-specialist-title">Выберите специалиста</h3>
+							<p class="booking__panel-description">Познакомьтесь с командой и выберите мастера.</p>
+							<div class="booking__option-grid booking__option-grid--specialists" id="booking-specialists" role="group" aria-label="Выбор специалиста"></div>
+						</div>
+
+						<div class="booking__panel" data-booking-panel="3" aria-labelledby="booking-date-title" hidden>
+							<h3 class="booking__panel-title" id="booking-date-title">Выберите дату</h3>
+							<p class="booking__panel-description">Даты доступны на ближайшие 90 дней.</p>
+							<label class="booking__field booking__date-field" for="booking-date">
+								<span class="booking__field-label">Дата визита</span>
+								<input class="booking__input" id="booking-date" name="date" type="date" required>
+							</label>
+						</div>
+
+						<div class="booking__panel" data-booking-panel="4" aria-labelledby="booking-time-title" hidden>
+							<h3 class="booking__panel-title" id="booking-time-title">Выберите время</h3>
+							<p class="booking__panel-description">Доступные демонстрационные слоты на выбранную дату.</p>
+							<div class="booking__time-grid" id="booking-times" role="group" aria-label="Выбор времени"></div>
+						</div>
+
+						<div class="booking__panel" data-booking-panel="5" aria-labelledby="booking-contact-title" hidden>
+							<h3 class="booking__panel-title" id="booking-contact-title">Как к вам обращаться?</h3>
+							<p class="booking__panel-description">Контакты используются только для демонстрации на этом экране.</p>
+							<div class="booking__fields">
+								<label class="booking__field" for="booking-name">
+									<span class="booking__field-label">Ваше имя</span>
+									<input class="booking__input" id="booking-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="80" placeholder="Например, Анна" required aria-describedby="booking-name-error">
+									<span class="booking__field-error" id="booking-name-error" hidden></span>
+								</label>
+								<label class="booking__field" for="booking-phone">
+									<span class="booking__field-label">Номер телефона</span>
+									<input class="booking__input" id="booking-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="24" placeholder="+7 999 123-45-67" required aria-describedby="booking-phone-error">
+									<span class="booking__field-error" id="booking-phone-error" hidden></span>
+								</label>
+							</div>
+							<p class="booking__error" data-booking-error role="alert" hidden></p>
+						</div>
+
+						<div class="booking__panel" data-booking-panel="6" aria-labelledby="booking-review-title" hidden>
+							<h3 class="booking__panel-title" id="booking-review-title">Проверьте выбранное</h3>
+							<p class="booking__panel-description">После подтверждения появится демонстрационный итог. Бронирование не создаётся.</p>
+							<dl class="booking__summary">
+								<div><dt>Услуга</dt><dd data-booking-summary="service"></dd></div>
+								<div><dt>Специалист</dt><dd data-booking-summary="specialist"></dd></div>
+								<div><dt>Дата и время</dt><dd data-booking-summary="datetime"></dd></div>
+								<div><dt>Имя</dt><dd data-booking-summary="name"></dd></div>
+								<div><dt>Телефон</dt><dd data-booking-summary="phone"></dd></div>
+							</dl>
+						</div>
+
+						<div class="booking__actions">
+							<button class="booking__text-button" type="button" data-booking-back hidden>Назад</button>
+							<button class="booking__text-button booking__reset" type="button" data-booking-reset>Сбросить</button>
+							<button class="button booking__next" type="button" data-booking-next disabled>Продолжить</button>
+						</div>
+					</form>
+
+					<section class="booking__complete" data-booking-complete aria-labelledby="booking-complete-title" hidden>
+						<p class="booking__complete-mark" aria-hidden="true">✓</p>
+						<p class="booking__eyebrow">Демонстрационный сценарий завершён</p>
+						<h3 class="booking__complete-title" id="booking-complete-title">Спасибо, <span data-booking-complete-name></span></h3>
+						<p class="booking__complete-description">Это демонстрационная запись. Данные никуда не отправляются, запись в салоне не создана.</p>
+						<dl class="booking__summary booking__summary--complete">
+							<div><dt>Услуга</dt><dd data-booking-complete="service"></dd></div>
+							<div><dt>Специалист</dt><dd data-booking-complete="specialist"></dd></div>
+							<div><dt>Дата и время</dt><dd data-booking-complete="datetime"></dd></div>
+						</dl>
+						<button class="button booking__restart" type="button" data-booking-restart>Начать заново</button>
+					</section>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="site-footer__inner">
+				<div class="site-footer__identity">
+					<a class="brand site-footer__brand" href="#home" aria-label="AURELLE SPA — на главную">
+						<span class="brand__name">AURELLE</span>
+						<span class="brand__descriptor">SPA</span>
+					</a>
+					<p class="site-footer__note">Демонстрационный сайт AURELLE SPA</p>
+				</div>
+				<nav class="site-footer__navigation" aria-label="Навигация в подвале">
+					<a href="#services">Услуги</a>
+					<a href="#specialists">Специалисты</a>
+					<a href="#gallery">Атмосфера</a>
+					<a href="#reviews">Отзывы</a>
+					<a href="#booking">Онлайн-запись</a>
+				</nav>
+			</div>
+		</footer>
+
+		<dialog class="gallery-viewer" id="gallery-viewer" aria-label="Просмотр фотографии">
+			<button class="gallery-viewer__close" type="button" aria-label="Закрыть фотографию">×</button>
+			<img class="gallery-viewer__image" alt="">
+			<p class="gallery-viewer__caption" aria-live="polite"></p>
+		</dialog>
+	</body>
+</html>
